@@ -1,0 +1,96 @@
+{
+ "page": 2,
+ "pages": 2,
+ "items": [
+  {
+   "bean": "Honduras Marcala",
+   "origin": "Honduras",
+   "price": "$8.98",
+   "stock": "low"
+  },
+  {
+   "bean": "India Monsoon Malabar",
+   "origin": "India",
+   "price": "-",
+   "stock": "sold out"
+  },
+  {
+   "bean": "Jamaica Blue Ridge",
+   "origin": "Jamaica",
+   "price": "$11.23",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Kenya AA Nyeri",
+   "origin": "Kenya",
+   "price": "$7.20",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Malawi Misuku",
+   "origin": "Malawi",
+   "price": "$11.56",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Panama Boquete",
+   "origin": "Panama",
+   "price": "$9.85",
+   "stock": "low"
+  },
+  {
+   "bean": "Mexico Chiapas",
+   "origin": "Mexico",
+   "price": "$8.52",
+   "stock": "low"
+  },
+  {
+   "bean": "Myanmar Shan",
+   "origin": "Myanmar",
+   "price": " $10.33 ",
+   "stock": "low"
+  },
+  {
+   "bean": "Nicaragua Jinotega",
+   "origin": "Nicaragua",
+   "price": "$9.66",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Peru Cajamarca",
+   "origin": "Peru",
+   "price": "$7.97",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Rwanda Nyamasheke",
+   "origin": "Rwanda",
+   "price": "$10.38",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Sumatra Mandheling",
+   "origin": "Indonesia",
+   "price": "$11.07",
+   "stock": "low"
+  },
+  {
+   "bean": "Tanzania Kilimanjaro",
+   "origin": "Tanzania",
+   "price": " $7.77 ",
+   "stock": "low"
+  },
+  {
+   "bean": "Uganda Bugisu",
+   "origin": "Uganda",
+   "price": "$10.64",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Yemen Haraz",
+   "origin": "Yemen",
+   "price": "$9.15",
+   "stock": "low"
+  }
+ ]
+}

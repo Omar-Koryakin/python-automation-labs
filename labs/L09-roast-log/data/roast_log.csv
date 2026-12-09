@@ -1,0 +1,181 @@
+batch_id,date,bean,green_kg,roasted_kg,charge_temp_c,drop_temp_c,minutes,roaster
+R-0001,2026-01-02,Colombia Huila,7.7,6.84,192,211,11.3,Nadia
+R-0002,2026-01-03,Costa Rica Tarrazu,8.6,7.31,210,217,15.3,Nadia
+R-0003,2026-01-03,Ethiopia Yirgacheffe,12.4,10.57,191,217,15.0,Marco
+R-0004,2026-01-06,India Monsoon Malabar,8.3,7.13,201,220,13.7,Nadia
+R-0005,2026-01-06,India Monsoon Malabar,9.6,8.37,208,209,12.0,Marco
+R-0006,2026-01-08,Honduras Marcala,9.7,8.45,195,215,11.6,Marco
+R-0007,2026-01-09,Peru Cajamarca,13.3,11.51,205,217,13.4,Nadia
+R-0008,2026-01-09,Brazil Cerrado,7.5,6.52,210,209,12.5,Marco
+R-0009,2026-01-12,Ethiopia Yirgacheffe,6.4,5.65,210,212,11.1,Marco
+R-0010,2026-01-12,Brazil Cerrado,10.2,9.13,210,208,10.1,Nadia
+R-0011,2026-01-13,Peru Cajamarca,6.7,5.87,190,213,12.0,Nadia
+R-0012,2026-01-14,Guatemala Antigua,8.8,7.55,193,217,14.4,Marco
+R-0013,2026-01-14,India Monsoon Malabar,13.9,11.95,202,217,13.4,Marco
+R-0014,2026-01-15,Kenya AA Nyeri,6.8,5.86,191,221,14.2,Marco
+R-0015,2026-01-17,Mexico Chiapas,6.8,6.11,208,208,10.0,Nadia
+R-0016,2026-01-19,Rwanda Nyamasheke,13.8,12.12,197,210,10.6,Marco
+R-0017,2026-01-19,Guatemala Antigua,13.0,11.26,198,219,13.9,Nadia
+R-0018,2026-01-22,Rwanda Nyamasheke,14.5,12.75,207,212,11.9,Nadia
+R-0019,2026-01-24,Honduras Marcala,7.4,6.53,190,213,10.9,Marco
+R-0020,2026-01-24,Ethiopia Yirgacheffe,10.3,8.78,205,219,15.0,Nadia
+R-0021,2026-01-26,Sumatra Mandheling,14.8,12.52,208,216,15.0,Marco
+R-0022,2026-01-29,Sumatra Mandheling,14.9,13.22,206,212,11.4,Nadia
+R-0023,2026-01-31,Brazil Cerrado,11.7,10.39,208,212,10.3,Marco
+R-0024,2026-01-31,Sumatra Mandheling,12.4,10.89,197,211,11.2,Marco
+R-0025,2026-02-02,Peru Cajamarca,10.8,9.22,194,217,13.8,Marco
+R-0026,2026-02-02,Honduras Marcala,13.5,11.68,207,220,14.4,Nadia
+R-0027,2026-02-04,Guatemala Antigua,7.9,7.03,207,208,9.6,Marco
+R-0028,2026-02-06,Brazil Cerrado,14.0,12.61,198,210,9.8,Nadia
+R-0029,2026-02-06,India Monsoon Malabar,6.7,5.8,195,214,12.0,Marco
+R-0030,2026-02-06,Rwanda Nyamasheke,13.0,11.49,193,213,12.0,Nadia
+R-0031,2026-02-06,Costa Rica Tarrazu,6.6,5.76,210,213,11.7,Marco
+R-0032,2026-02-06,Costa Rica Tarrazu,7.8,6.77,197,213,13.4,Marco
+R-0033,2026-02-11,Brazil Cerrado,6.5,5.67,199,214,12.2,Nadia
+R-0034,2026-02-13,Costa Rica Tarrazu,11.7,10.22,208,216,13.0,Nadia
+R-0035,2026-02-13,Ethiopia Yirgacheffe,6.2,5.33,192,216,13.1,Marco
+R-0036,2026-02-14,Peru Cajamarca,7.6,6.7,204,213,10.5,Marco
+R-0037,2026-02-14,Peru Cajamarca,14.7,12.86,197,210,12.1,Nadia
+R-0038,2026-02-14,Brazil Cerrado,9.6,8.42,203,210,11.1,Marco
+R-0039,2026-02-17,Sumatra Mandheling,14.8,13.0,191,208,11.1,Marco
+R-0040,2026-02-17,Costa Rica Tarrazu,9.4,8.05,196,214,13.7,Marco
+R-0041,2026-02-18,Brazil Cerrado,7.1,6.35,202,209,9.9,Nadia
+R-0042,2026-02-18,Mexico Chiapas,6.2,5.38,193,212,12.0,Marco
+R-0043,2026-02-19,India Monsoon Malabar,8.4,7.49,197,210,9.7,Nadia
+R-0044,2026-02-21,Ethiopia Yirgacheffe,13.9,12.02,191,213,12.4,Marco
+R-0045,2026-02-21,Costa Rica Tarrazu,10.1,8.76,207,212,13.2,Nadia
+R-0046,2026-02-24,Costa Rica Tarrazu,14.6,12.48,201,217,14.5,Nadia
+R-0047,2026-02-24,Rwanda Nyamasheke,11.2,9.91,206,210,11.5,Nadia
+R-0048,2026-02-24,Rwanda Nyamasheke,6.8,5.87,204,215,13.3,Marco
+R-0049,2026-02-25,India Monsoon Malabar,15.0,13.02,191,215,12.8,Marco
+R-0050,2026-02-25,India Monsoon Malabar,12.9,10.93,195,218,15.5,Marco
+R-0051,2026-02-25,Peru Cajamarca,12.6,11.27,190,207,10.2,Nadia
+R-0052,2026-02-26,Costa Rica Tarrazu,11.8,10.46,194,212,11.3,Nadia
+R-0053,2026-02-26,Sumatra Mandheling,12.8,10.93,190,221,15.3,Nadia
+R-0054,2026-02-27,Rwanda Nyamasheke,14.5,12.3,208,218,15.0,Marco
+R-0055,2026-02-28,Honduras Marcala,9.1,7.84,209,220,14.5,Nadia
+R-0056,2026-02-28,Ethiopia Yirgacheffe,7.7,6.69,202,216,13.5,Nadia
+R-0057,2026-02-28,Ethiopia Yirgacheffe,9.6,,191,210,10.2,Nadia
+R-0058,2026-02-28,Rwanda Nyamasheke,15.0,13.13,207,210,10.9,Marco
+R-0059,2026-02-28,Rwanda Nyamasheke,13.0,11.53,194,214,11.1,Nadia
+R-0060,2026-03-02,Colombia Huila,12.3,10.68,199,217,13.1,Nadia
+R-0061,2026-03-03,Peru Cajamarca,10.2,8.95,199,213,12.3,Marco
+R-0062,2026-03-04,Honduras Marcala,10.4,9.13,198,211,10.6,Marco
+R-0063,2026-03-04,Brazil Cerrado,6.8,6.06,204,209,10.2,Nadia
+R-0064,2026-03-07,Guatemala Antigua,13.4,11.87,208,210,10.3,Marco
+R-0065,2026-03-07,Colombia Huila,14.3,12.45,193,210,12.2,Nadia
+R-0066,2026-03-09,India Monsoon Malabar,9.7,8.6,195,214,11.8,Nadia
+R-0067,2026-03-09,Ethiopia Yirgacheffe,13.0,11.31,210,216,11.8,Marco
+R-0068,2026-03-09,Honduras Marcala,9.4,8.23,210,214,11.9,Marco
+R-0069,2026-03-10,Honduras Marcala,14.2,12.51,192,211,10.3,Marco
+R-0070,2026-03-12,Ethiopia Yirgacheffe,11.4,10.05,202,213,10.9,Nadia
+R-0071,2026-03-13,Ethiopia Yirgacheffe,10.6,9.14,204,213,12.5,Marco
+R-0072,2026-03-13,India Monsoon Malabar,12.7,11.4,200,211,9.5,Nadia
+R-0073,2026-03-16,Peru Cajamarca,11.0,9.4,201,216,14.3,Marco
+R-0074,2026-03-16,Ethiopia Yirgacheffe,6.8,5.85,197,215,13.5,Marco
+R-0075,2026-03-16,Mexico Chiapas,10.2,8.77,199,215,13.0,Marco
+R-0076,2026-03-17,India Monsoon Malabar,10.5,8.99,207,213,14.1,Nadia
+R-0077,2026-03-17,Colombia Huila,7.9,6.81,193,221,14.6,Nadia
+R-0078,2026-03-18,Costa Rica Tarrazu,11.9,10.43,199,214,11.4,Marco
+R-0079,2026-03-18,Mexico Chiapas,7.6,6.57,203,215,13.1,Marco
+R-0080,2026-03-20,Mexico Chiapas,11.1,9.91,196,212,10.0,Nadia
+R-0081,2026-03-20,Brazil Cerrado,10.1,8.85,197,218,12.4,Nadia
+R-0082,2026-03-20,Sumatra Mandheling,8.4,7.23,198,219,14.6,Marco
+R-0083,2026-03-23,Guatemala Antigua,11.1,9.92,199,208,9.6,Marco
+R-0084,2026-03-25,India Monsoon Malabar,7.5,6.6,210,208,10.1,Marco
+R-0085,2026-03-27,Costa Rica Tarrazu,7.0,6.11,191,214,12.1,Marco
+R-0086,2026-03-30,India Monsoon Malabar,7.5,6.61,200,214,12.4,Nadia
+R-0087,2026-03-30,Guatemala Antigua,9.7,8.17,194,218,15.3,Marco
+R-0088,2026-03-30,Brazil Cerrado,12.0,10.74,205,213,10.3,Nadia
+R-0089,2026-03-31,India Monsoon Malabar,10.2,9.01,197,211,11.4,Nadia
+R-0090,2026-04-01,Brazil Cerrado,12.2,10.82,208,210,10.5,Nadia
+R-0091,2026-04-01,Colombia Huila,8.3,7.26,205,214,12.5,Nadia
+R-0092,2026-04-02,Brazil Cerrado,9.9,8.46,191,220,14.6,Marco
+R-0093,2026-04-03,Ethiopia Yirgacheffe,7.1,6.25,208,211,11.3,Nadia
+R-0094,2026-04-03,Guatemala Antigua,8.2,7.02,201,219,14.5,Marco
+R-0095,2026-04-04,Honduras Marcala,11.0,9.59,197,213,11.6,Marco
+R-0096,2026-04-04,India Monsoon Malabar,10.2,8.83,209,216,12.5,Marco
+R-0097,2026-04-04,Kenya AA Nyeri,13.1,11.54,193,215,12.5,Nadia
+R-0098,2026-04-04,Sumatra Mandheling,6.5,5.57,199,215,13.4,Marco
+R-0099,2026-04-06,Rwanda Nyamasheke,11.8,10.12,208,217,14.3,Marco
+R-0100,2026-04-07,Colombia Huila,11.9,10.27,192,216,13.4,Marco
+R-0101,2026-04-08,Colombia Huila,13.6,11.45,208,222,15.4,Marco
+R-0102,2026-04-10,Guatemala Antigua,12.0,10.48,201,212,11.8,Marco
+R-0103,2026-04-10,Ethiopia Yirgacheffe,6.7,5.84,204,217,12.5,Nadia
+R-0104,2026-04-10,Kenya AA Nyeri,12.1,10.62,205,209,10.6,Marco
+R-0105,2026-04-11,Kenya AA Nyeri,7.7,6.52,202,218,15.0,Marco
+R-0106,2026-04-11,Rwanda Nyamasheke,14.1,12.46,199,214,10.8,Nadia
+R-0107,2026-04-14,India Monsoon Malabar,13.8,11.84,193,216,13.9,Marco
+R-0108,2026-04-17,Guatemala Antigua,14.7,13.18,209,208,9.8,Nadia
+R-0109,2026-04-17,Brazil Cerrado,8.7,7.67,195,211,10.9,Marco
+R-0110,2026-04-17,Ethiopia Yirgacheffe,12.7,10.9,196,216,14.8,Nadia
+R-0111,2026-04-18,Mexico Chiapas,11.7,10.25,193,212,11.3,Marco
+R-0112,2026-04-21,India Monsoon Malabar,13.7,11.66,200,219,14.8,Marco
+R-0113,2026-04-21,Honduras Marcala,7.8,6.98,202,213,9.7,Nadia
+R-0114,2026-04-23,Colombia Huila,12.0,10.46,200,215,13.5,Nadia
+R-0115,2026-04-24,Brazil Cerrado,13.6,12.01,210,212,9.8,Marco
+R-0116,2026-04-24,Kenya AA Nyeri,6.6,5.76,193,218,13.2,Nadia
+R-0117,2026-04-25,India Monsoon Malabar,9.5,8.15,198,220,13.7,Marco
+R-0118,2026-04-27,India Monsoon Malabar,8.2,7.15,196,214,12.4,Marco
+R-0119,2026-04-30,Costa Rica Tarrazu,9.6,8.53,206,208,9.9,Marco
+R-0120,2026-05-01,Mexico Chiapas,13.3,11.33,200,218,14.5,Marco
+R-0121,2026-05-04,Kenya AA Nyeri,10.2,8.94,201,210,11.2,Marco
+R-0122,2026-05-04,Peru Cajamarca,13.1,11.21,195,213,13.8,Marco
+R-0123,2026-05-04,Brazil Cerrado,14.3,12.3,206,216,13.4,Marco
+R-0124,2026-05-04,Honduras Marcala,13.7,11.94,206,213,12.6,Marco
+R-0125,2026-05-06,Ethiopia Yirgacheffe,13.0,11.29,190,217,13.5,Marco
+R-0126,2026-05-07,Guatemala Antigua,11.8,10.45,200,213,11.3,Nadia
+R-0127,2026-05-08,Costa Rica Tarrazu,11.0,9.73,197,211,10.6,Marco
+R-0128,2026-05-08,Rwanda Nyamasheke,7.9,6.95,191,214,10.7,Marco
+R-0129,2026-05-08,Colombia Huila,8.0,6.93,202,211,12.1,Marco
+R-0130,2026-05-08,Rwanda Nyamasheke,9.5,8.27,202,215,12.4,Marco
+R-0131,2026-05-09,Honduras Marcala,8.6,7.73,195,210,9.7,Nadia
+R-0132,2026-05-09,Peru Cajamarca,14.3,12.46,203,215,13.1,Nadia
+R-0133,2026-05-09,Guatemala Antigua,12.6,,204,216,12.2,Nadia
+R-0134,2026-05-11,Mexico Chiapas,10.3,8.8,190,219,14.8,Nadia
+R-0135,2026-05-11,Ethiopia Yirgacheffe,9.5,8.1,209,219,15.4,Nadia
+R-0136,2026-05-12,Rwanda Nyamasheke,6.3,5.59,198,215,11.6,Nadia
+R-0137,2026-05-13,Mexico Chiapas,9.5,8.23,194,217,13.4,Marco
+R-0138,2026-05-21,India Monsoon Malabar,11.6,9.95,204,212,13.7,Marco
+R-0139,2026-05-21,Peru Cajamarca,14.1,12.16,201,215,13.8,Marco
+R-0140,2026-05-22,India Monsoon Malabar,13.7,11.69,201,214,14.4,Marco
+R-0141,2026-05-22,Honduras Marcala,10.8,9.22,204,217,15.1,Nadia
+R-0142,2026-05-23,India Monsoon Malabar,8.5,7.42,207,215,12.5,Nadia
+R-0143,2026-05-25,Peru Cajamarca,6.0,5.11,191,222,15.2,Marco
+R-0144,2026-05-26,Colombia Huila,7.7,6.85,197,207,9.6,Marco
+R-0145,2026-05-28,Brazil Cerrado,13.6,12.05,210,209,10.8,Nadia
+R-0146,2026-05-29,Sumatra Mandheling,9.8,8.64,198,212,11.2,Nadia
+R-0147,2026-05-30,Honduras Marcala,7.3,6.31,190,213,11.9,Marco
+R-0148,2026-05-30,Kenya AA Nyeri,13.2,11.73,210,210,10.2,Marco
+R-0149,2026-05-30,Sumatra Mandheling,9.8,8.64,199,213,10.4,Marco
+R-0150,2026-05-30,Rwanda Nyamasheke,6.1,5.4,209,213,11.1,Nadia
+R-0151,2026-06-02,Rwanda Nyamasheke,10.1,8.8,194,214,12.8,Nadia
+R-0152,2026-06-04,Mexico Chiapas,14.2,12.5,206,209,10.7,Marco
+R-0153,2026-06-04,Guatemala Antigua,12.6,11.15,206,206,9.9,Marco
+R-0154,2026-06-04,Colombia Huila,13.3,11.85,200,210,10.2,Nadia
+R-0155,2026-06-04,Colombia Huila,10.5,9.19,208,212,12.0,Nadia
+R-0156,2026-06-05,Ethiopia Yirgacheffe,9.0,7.73,199,220,13.4,Marco
+R-0157,2026-06-05,Kenya AA Nyeri,9.6,8.51,204,211,11.3,Nadia
+R-0158,2026-06-06,Mexico Chiapas,10.4,9.09,191,216,12.7,Nadia
+R-0159,2026-06-08,Mexico Chiapas,12.7,11.23,203,208,9.8,Marco
+R-0160,2026-06-09,Colombia Huila,7.2,6.39,198,210,10.0,Nadia
+R-0161,2026-06-11,Rwanda Nyamasheke,11.1,9.55,194,217,14.3,Nadia
+R-0162,2026-06-12,Costa Rica Tarrazu,14.1,12.54,207,211,9.9,Marco
+R-0163,2026-06-13,Brazil Cerrado,10.8,9.38,196,216,12.6,Marco
+R-0164,2026-06-15,Kenya AA Nyeri,11.0,9.47,200,216,13.8,Marco
+R-0165,2026-06-15,Brazil Cerrado,12.6,11.0,204,211,11.4,Marco
+R-0166,2026-06-16,Kenya AA Nyeri,12.8,11.31,194,215,11.7,Nadia
+R-0167,2026-06-16,Peru Cajamarca,14.2,12.54,207,212,10.5,Marco
+R-0168,2026-06-17,Costa Rica Tarrazu,8.6,7.39,204,217,14.5,Marco
+R-0169,2026-06-17,Honduras Marcala,13.6,11.76,194,214,12.6,Marco
+R-0170,2026-06-17,Ethiopia Yirgacheffe,7.7,6.81,207,210,11.3,Marco
+R-0171,2026-06-20,Costa Rica Tarrazu,12.0,10.4,199,214,14.3,Nadia
+R-0172,2026-06-20,Colombia Huila,10.2,8.94,201,213,12.1,Nadia
+R-0173,2026-06-23,Sumatra Mandheling,9.1,7.81,200,219,14.3,Nadia
+R-0174,2026-06-23,Rwanda Nyamasheke,9.0,8.02,199,213,10.9,Nadia
+R-0175,2026-06-23,Costa Rica Tarrazu,14.3,12.25,205,217,13.9,Marco
+R-0176,2026-06-24,Sumatra Mandheling,10.4,9.26,205,209,10.6,Nadia
+R-0177,2026-06-26,Costa Rica Tarrazu,8.2,7.12,202,215,12.4,Marco
+R-0178,2026-06-27,Ethiopia Yirgacheffe,10.8,9.41,204,211,11.6,Marco
+R-0179,2026-06-27,Ethiopia Yirgacheffe,9.9,8.46,191,214,13.6,Marco
+R-0180,2026-06-27,Peru Cajamarca,10.9,9.39,203,217,14.7,Nadia

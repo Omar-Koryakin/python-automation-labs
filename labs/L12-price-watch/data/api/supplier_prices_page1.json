@@ -1,0 +1,95 @@
+{
+ "page": 1,
+ "pages": 2,
+ "items": [
+  {
+   "bean": "Bolivia Caranavi",
+   "origin": "Bolivia",
+   "price": " $9.15 ",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Brazil Cerrado",
+   "origin": "Brazil",
+   "price": "$8.61",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Burundi Kayanza",
+   "origin": "Burundi",
+   "price": "$11.80",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Cameroon Boyo",
+   "origin": "Cameroon",
+   "price": "$7.77",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Congo Kivu",
+   "origin": "DR Congo",
+   "price": "$9.47",
+   "stock": "low"
+  },
+  {
+   "bean": "Costa Rica Tarrazu",
+   "origin": "Costa Rica",
+   "price": " $7.20 ",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Cuba Turquino",
+   "origin": "Cuba",
+   "price": "$6.02",
+   "stock": "low"
+  },
+  {
+   "bean": "Tanzania Peaberry",
+   "origin": "Tanzania",
+   "price": "$10.40",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Dominican Barahona",
+   "origin": "Dominican Republic",
+   "price": "$6.23",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Ecuador Loja",
+   "origin": "Ecuador",
+   "stock": "low"
+  },
+  {
+   "bean": "El Salvador Santa Ana",
+   "origin": "El Salvador",
+   "price": "$7.97",
+   "stock": "low"
+  },
+  {
+   "bean": "Ethiopia Guji",
+   "origin": "Ethiopia",
+   "price": " $10.21 ",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Ethiopia Sidamo",
+   "origin": "Ethiopia",
+   "price": "$9.62",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Ethiopia Yirgacheffe",
+   "origin": "Ethiopia",
+   "price": "$10.55",
+   "stock": "in stock"
+  },
+  {
+   "bean": "Guatemala Antigua",
+   "origin": "Guatemala",
+   "price": "$7.57",
+   "stock": "in stock"
+  }
+ ]
+}

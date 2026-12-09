@@ -1,0 +1,25 @@
+sku,name,origin,roast,size_g,price,cost,supplier
+JL-ETH-250,Ethiopia Yirgacheffe,Ethiopia,light,250,17.50,7.79,Highland Green Traders
+JL-ETH-1000,Ethiopia Yirgacheffe,Ethiopia,light,1000,50.00,21.59,Highland Green Traders
+JL-KEN-250,Kenya AA Nyeri,Kenya,light,250,18.00,7.94,Highland Green Traders
+JL-KEN-1000,Kenya AA Nyeri,Kenya,light,1000,52.00,24.31,Highland Green Traders
+JL-COL-250,Colombia Huila,Colombia,medium,250,14.50,6.51,Rio Verde Imports
+JL-COL-1000,Colombia Huila,Colombia,medium,1000,40.00,18.74,Rio Verde Imports
+JL-BRA-250,Brazil Cerrado,Brazil,medium,250,13.50,5.95,Rio Verde Imports
+JL-BRA-1000,Brazil Cerrado,Brazil,medium,1000,38.00,17.09,Rio Verde Imports
+JL-GUA-250,Guatemala Antigua,Guatemala,medium,250,15.00,6.70,Rio Verde Imports
+JL-GUA-1000,Guatemala Antigua,Guatemala,medium,1000,42.50,19.46,Rio Verde Imports
+JL-SUM-250,Sumatra Mandheling,Indonesia,dark,250,14.00,6.42,Sunrise Bean Co
+JL-SUM-1000,Sumatra Mandheling,Indonesia,dark,1000,39.50,17.60,Sunrise Bean Co
+JL-HON-250,Honduras Marcala,Honduras,medium,250,14.00,6.33,Rio Verde Imports
+JL-HON-1000,Honduras Marcala,Honduras,medium,1000,39.00,17.47,Rio Verde Imports
+JL-RWA-250,Rwanda Nyamasheke,Rwanda,light,250,16.50,7.37,Highland Green Traders
+JL-RWA-1000,Rwanda Nyamasheke,Rwanda,light,1000,46.00,20.21,Highland Green Traders
+JL-CRC-250,Costa Rica Tarrazu,Costa Rica,medium,250,16.00,6.94,Sunrise Bean Co
+JL-CRC-1000,Costa Rica Tarrazu,Costa Rica,medium,1000,44.50,19.71,Sunrise Bean Co
+JL-MEX-250,Mexico Chiapas,Mexico,dark,250,14.50,6.62,Sunrise Bean Co
+JL-MEX-1000,Mexico Chiapas,Mexico,dark,1000,40.50,18.36,Sunrise Bean Co
+JL-PER-250,Peru Cajamarca,Peru,medium,250,15.50,7.28,Sunrise Bean Co
+JL-PER-1000,Peru Cajamarca,Peru,medium,1000,43.00,19.03,Sunrise Bean Co
+JL-IND-250,India Monsoon Malabar,India,dark,250,13.50,6.28,Sunrise Bean Co
+JL-IND-1000,India Monsoon Malabar,India,dark,1000,38.00,16.94,Sunrise Bean Co

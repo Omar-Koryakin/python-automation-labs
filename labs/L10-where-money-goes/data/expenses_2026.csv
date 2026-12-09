@@ -1,0 +1,313 @@
+date,category,supplier,amount,paid_by
+2026-01-01,rent,Harbor Row Properties,2400.00,transfer
+2026-01-02,green coffee,Rio Verde Imports,928.37,card
+2026-01-02,shipping,QuickParcel,108.36,card
+2026-01-02,marketing,Orchard Ads,400.86,transfer
+2026-01-05,packaging,Kestrel Packaging,381.75,transfer
+2026-01-05,marketing,Newsletter Co,410.23,transfer
+2026-01-05,utilities,ClearFlow Water,171.79,transfer
+2026-01-07,marketing,Orchard Ads,403.76,card
+2026-01-08,green coffee,Highland Green Traders,1055.87,card
+2026-01-08,Packaging,Kestrel Packaging,217.24,transfer
+2026-01-08,packaging,Kestrel Packaging,74.36,transfer
+2026-01-09,shipping,North Star Freight,49.15,transfer
+2026-01-09,shipping,North Star Freight,162.84,transfer
+2026-01-09,shipping,QuickParcel,93.03,transfer
+2026-01-12,packaging,BoxWorks Supply,298.85,transfer
+2026-01-12,packaging,Kestrel Packaging,261.42,transfer
+2026-01-12,shipping,QuickParcel,112.62,card
+2026-01-12,utilities,Fibrelink Internet,377.76,transfer
+2026-01-13,green coffee,Highland Green Traders,1316.66,card
+2026-01-13,shipping,QuickParcel,92.77,transfer
+2026-01-13,marketing,Newsletter Co,352.92,card
+2026-01-14,shipping,QuickParcel,63.78,card
+2026-01-14,shipping,North Star Freight,103.45,card
+2026-01-15,marketing,PixelPress Print,198.11,transfer
+2026-01-15,marketing,PixelPress Print,60.60,transfer
+2026-01-15,marketing,PixelPress Print,172.23,card
+2026-01-16,shipping,North Star Freight,110.24,card
+2026-01-16,shipping,QuickParcel,104.42,transfer
+2026-01-19,green coffee,Highland Green Traders,1242.12,card
+2026-01-19,green coffee,Highland Green Traders,1169.64,transfer
+2026-01-19,packaging,BoxWorks Supply,73.84,card
+2026-01-19,shipping,North Star Freight,19.01,transfer
+2026-01-19,shipping,North Star Freight,159.87,transfer
+2026-01-19,marketing,Orchard Ads,222.85,transfer
+2026-01-20,shipping,North Star Freight,134.05,card
+2026-01-20,utilities,ClearFlow Water,495.71,transfer
+2026-01-22,equipment,RoastTech Parts,161.55,card
+2026-01-23,packaging,Kestrel Packaging,155.02,transfer
+2026-01-23,shipping,North Star Freight,138.98,card
+2026-01-26,packaging,Kestrel Packaging,308.60,card
+2026-01-26,shipping,North Star Freight,81.13,transfer
+2026-01-26,shipping,QuickParcel,169.23,card
+2026-01-27,shipping,QuickParcel,23.38,transfer
+2026-01-27,equipment,RoastTech Parts,847.84,card
+2026-01-28,shipping,QuickParcel,150.63,card
+2026-01-28,shipping,North Star Freight,71.37,transfer
+2026-01-29,packaging ,BoxWorks Supply,87.06,card
+2026-01-29,shipping,QuickParcel,59.33,transfer
+2026-01-29,shipping,QuickParcel,64.03,transfer
+2026-01-30,shipping,North Star Freight,32.16,transfer
+2026-01-30,shipping,North Star Freight,58.89,transfer
+2026-02-01,rent,Harbor Row Properties,2400.00,transfer
+2026-02-02,shipping,QuickParcel,67.51,transfer
+2026-02-03,shipping,North Star Freight,98.27,card
+2026-02-04,shipping,QuickParcel,63.47,card
+2026-02-05,utilities,Fibrelink Internet,261.07,transfer
+2026-02-06,packaging,Kestrel Packaging,234.25,transfer
+2026-02-09,packaging,Kestrel Packaging,157.73,transfer
+2026-02-09,shipping,North Star Freight,123.84,transfer
+2026-02-10,green coffee,Rio Verde Imports,684.50,transfer
+2026-02-10,shipping,North Star Freight,110.03,card
+2026-02-10,shipping,QuickParcel,17.36,card
+2026-02-10,equipment,Cafe Gear Depot,797.03,transfer
+2026-02-11,shipping,QuickParcel,155.26,transfer
+2026-02-11,shipping,QuickParcel,26.45,card
+2026-02-12,green coffee,Sunrise Bean Co,1219.68,transfer
+2026-02-12,packaging,BoxWorks Supply,79.47,transfer
+2026-02-12,packaging,Kestrel Packaging,291.21,transfer
+2026-02-12,shipping,North Star Freight,159.65,transfer
+2026-02-12,utilities,ClearFlow Water,96.13,transfer
+2026-02-13,shipping,QuickParcel,67.22,card
+2026-02-13,shipping,QuickParcel,152.33,transfer
+2026-02-16,marketing,PixelPress Print,92.52,transfer
+2026-02-17,green coffee,Highland Green Traders,965.08,transfer
+2026-02-17,packaging,BoxWorks Supply,418.24,transfer
+2026-02-17,packaging,BoxWorks Supply,410.87,card
+2026-02-17,packaging,Kestrel Packaging,145.95,card
+2026-02-17,Packaging,BoxWorks Supply,62.42,transfer
+2026-02-17,shipping,QuickParcel,51.83,transfer
+2026-02-17,marketing,PixelPress Print,275.37,transfer
+2026-02-19,green coffee,Highland Green Traders,975.33,card
+2026-02-19,shipping,North Star Freight,48.80,transfer
+2026-02-19,shipping,QuickParcel,169.73,transfer
+2026-02-19,marketing,Newsletter Co,240.22,card
+2026-02-20,utilities,Bay Power and Light,322.93,transfer
+2026-02-23,marketing,Newsletter Co,223.28,card
+2026-02-24,green coffee,Rio Verde Imports,2193.84,card
+2026-02-24,shipping,North Star Freight,102.47,card
+2026-02-24,equipment,RoastTech Parts,245.23,card
+2026-02-25,green coffee,Highland Green Traders,798.37,card
+2026-02-25,packaging,BoxWorks Supply,263.49,card
+2026-02-25,marketing,PixelPress Print,180.20,card
+2026-02-26,green coffee,Rio Verde Imports,1343.10,transfer
+2026-02-26,shipping,QuickParcel,30.87,card
+2026-02-27,green coffee,Highland Green Traders,1824.19,transfer
+2026-02-27,green coffee,Sunrise Bean Co,1569.10,transfer
+2026-02-27,packaging,Kestrel Packaging,160.89,card
+2026-03-01,rent,Harbor Row Properties,2400.00,transfer
+2026-03-02,shipping,North Star Freight,179.22,transfer
+2026-03-03,packaging,Kestrel Packaging,353.21,transfer
+2026-03-03,packaging,BoxWorks Supply,117.91,card
+2026-03-03,shipping,North Star Freight,27.15,card
+2026-03-04,green coffee,Rio Verde Imports,1549.66,card
+2026-03-04,packaging,Kestrel Packaging,229.05,card
+2026-03-04,packaging,Kestrel Packaging,357.99,card
+2026-03-04,Shiping,North Star Freight,141.58,transfer
+2026-03-04,marketing,PixelPress Print,53.98,card
+2026-03-05,green coffee,Rio Verde Imports,1801.96,transfer
+2026-03-05,shipping,North Star Freight,99.94,transfer
+2026-03-05,marketing,PixelPress Print,148.05,card
+2026-03-05,utilities,Bay Power and Light,191.25,transfer
+2026-03-06,shipping,QuickParcel,165.68,transfer
+2026-03-06,shipping,North Star Freight,96.52,transfer
+2026-03-09,packaging,Kestrel Packaging,366.28,card
+2026-03-09,packaging,Kestrel Packaging,125.70,transfer
+2026-03-09,packaging,BoxWorks Supply,288.51,transfer
+2026-03-09,marketing,PixelPress Print,406.11,card
+2026-03-10,marketing,PixelPress Print,75.61,card
+2026-03-10,equipment,RoastTech Parts,667.45,card
+2026-03-11,green coffee,Highland Green Traders,1371.43,transfer
+2026-03-11,green coffee,Rio Verde Imports,1196.34,transfer
+2026-03-11,green coffee,Rio Verde Imports,1027.04,card
+2026-03-11,shipping,North Star Freight,50.17,card
+2026-03-11,shipping,North Star Freight,132.80,transfer
+2026-03-12,packaging,Kestrel Packaging,89.95,card
+2026-03-12,packaging,BoxWorks Supply,371.91,card
+2026-03-12,shipping,QuickParcel,92.20,transfer
+2026-03-12,marketing,PixelPress Print,318.70,transfer
+2026-03-12,utilities,Fibrelink Internet,158.61,transfer
+2026-03-13,green coffee,Sunrise Bean Co,853.99,card
+2026-03-13,packaging,BoxWorks Supply,127.39,card
+2026-03-13,shipping,QuickParcel,167.82,transfer
+2026-03-16,packaging,BoxWorks Supply,331.30,card
+2026-03-16,packaging ,BoxWorks Supply,239.45,card
+2026-03-16,shipping,QuickParcel,15.51,transfer
+2026-03-17,equipment,Cafe Gear Depot,554.53,transfer
+2026-03-18,shipping,North Star Freight,178.90,transfer
+2026-03-18,Shiping,QuickParcel,84.52,transfer
+2026-03-19,shipping,QuickParcel,25.21,card
+2026-03-20,packaging,Kestrel Packaging,327.85,card
+2026-03-20,shipping,North Star Freight,71.35,card
+2026-03-20,utilities,ClearFlow Water,104.86,transfer
+2026-03-23,green coffee,Rio Verde Imports,701.23,card
+2026-03-23,green coffee,Sunrise Bean Co,1978.37,transfer
+2026-03-24,shipping,North Star Freight,92.72,transfer
+2026-03-24,marketing,Orchard Ads,228.84,card
+2026-03-24,equipment,Cafe Gear Depot,704.67,transfer
+2026-03-24,equipment,Cafe Gear Depot,589.07,card
+2026-03-25,shipping,North Star Freight,69.93,card
+2026-03-25,marketing,PixelPress Print,246.33,card
+2026-03-26,shipping,QuickParcel,53.47,transfer
+2026-03-26,Shiping,QuickParcel,110.95,transfer
+2026-03-26,equipment,RoastTech Parts,737.72,card
+2026-03-27,green coffee,Rio Verde Imports,957.05,transfer
+2026-04-01,green coffee,Sunrise Bean Co,639.25,transfer
+2026-04-01,equipment,Cafe Gear Depot,325.40,card
+2026-04-01,rent,Harbor Row Properties,2400.00,transfer
+2026-04-02,green coffee,Rio Verde Imports,1665.53,card
+2026-04-02,shipping,North Star Freight,163.83,transfer
+2026-04-02,Shiping,QuickParcel,141.88,transfer
+2026-04-03,equipment,RoastTech Parts,258.16,card
+2026-04-05,utilities,Fibrelink Internet,112.84,transfer
+2026-04-06,green coffee,Rio Verde Imports,996.60,transfer
+2026-04-06,packaging,Kestrel Packaging,368.96,card
+2026-04-06,packaging,BoxWorks Supply,217.63,card
+2026-04-06,shipping,QuickParcel,126.39,card
+2026-04-06,marketing,PixelPress Print,309.70,transfer
+2026-04-08,equipment,Cafe Gear Depot,218.06,transfer
+2026-04-09,green coffee,Sunrise Bean Co,1478.28,transfer
+2026-04-09,green coffee,Rio Verde Imports,915.78,transfer
+2026-04-10,shipping,North Star Freight,55.50,transfer
+2026-04-10,marketing,Newsletter Co,289.01,card
+2026-04-12,utilities,Fibrelink Internet,148.73,transfer
+2026-04-13,marketing,Orchard Ads,232.02,card
+2026-04-14,equipment,Cafe Gear Depot,677.59,card
+2026-04-15,packaging,BoxWorks Supply,411.06,transfer
+2026-04-16,green coffee,Highland Green Traders,1056.43,card
+2026-04-16,packaging,BoxWorks Supply,76.91,transfer
+2026-04-20,packaging,BoxWorks Supply,94.18,transfer
+2026-04-20,shipping,North Star Freight,50.88,transfer
+2026-04-20,shipping,North Star Freight,178.85,card
+2026-04-20,shipping,QuickParcel,83.45,card
+2026-04-20,utilities,Fibrelink Internet,311.12,transfer
+2026-04-21,shipping,North Star Freight,113.17,transfer
+2026-04-21,marketing,Orchard Ads,143.03,transfer
+2026-04-21,equipment,Cafe Gear Depot,608.08,card
+2026-04-22,green coffee,Highland Green Traders,1208.89,transfer
+2026-04-22,packaging ,BoxWorks Supply,265.48,transfer
+2026-04-23,packaging,Kestrel Packaging,300.23,card
+2026-04-23,shipping,North Star Freight,37.64,card
+2026-04-24,shipping,North Star Freight,33.09,card
+2026-04-24,Shiping,North Star Freight,112.67,transfer
+2026-04-27,packaging,BoxWorks Supply,109.31,card
+2026-04-27,marketing,Orchard Ads,231.33,card
+2026-04-30,packaging,Kestrel Packaging,182.02,card
+2026-05-01,marketing,Orchard Ads,301.97,card
+2026-05-01,rent,Harbor Row Properties,2400.00,transfer
+2026-05-04,packaging,Kestrel Packaging,278.53,card
+2026-05-04,shipping,QuickParcel,21.67,card
+2026-05-04,shipping,QuickParcel,177.12,transfer
+2026-05-04,marketing,PixelPress Print,350.80,transfer
+2026-05-04,equipment,Cafe Gear Depot,379.50,card
+2026-05-05,Shiping,QuickParcel,102.76,card
+2026-05-05,marketing,Orchard Ads,336.24,transfer
+2026-05-05,marketing,Newsletter Co,310.55,card
+2026-05-05,utilities,Bay Power and Light,248.22,transfer
+2026-05-06,shipping,QuickParcel,119.59,transfer
+2026-05-06,shipping,North Star Freight,23.08,transfer
+2026-05-06,marketing,Orchard Ads,52.96,transfer
+2026-05-07,packaging,BoxWorks Supply,143.15,transfer
+2026-05-07,shipping,QuickParcel,81.98,transfer
+2026-05-07,marketing,PixelPress Print,101.55,card
+2026-05-08,green coffee,Highland Green Traders,1224.83,card
+2026-05-11,green coffee,Rio Verde Imports,846.54,transfer
+2026-05-11,marketing,PixelPress Print,71.81,transfer
+2026-05-11,marketing,PixelPress Print,98.69,card
+2026-05-12,packaging,BoxWorks Supply,115.92,transfer
+2026-05-12,utilities,Fibrelink Internet,410.92,transfer
+2026-05-14,shipping,North Star Freight,169.56,card
+2026-05-14,equipment,Cafe Gear Depot,572.07,transfer
+2026-05-15,shipping,North Star Freight,149.21,card
+2026-05-18,packaging,Kestrel Packaging,278.06,transfer
+2026-05-18,packaging,Kestrel Packaging,96.54,card
+2026-05-18,shipping,QuickParcel,118.87,card
+2026-05-18,shipping,North Star Freight,156.29,card
+2026-05-18,marketing,PixelPress Print,311.54,transfer
+2026-05-19,shipping,North Star Freight,71.82,transfer
+2026-05-19,marketing,Orchard Ads,42.41,transfer
+2026-05-19,equipment,Cafe Gear Depot,235.86,transfer
+2026-05-20,utilities,ClearFlow Water,405.86,transfer
+2026-05-21,packaging,Kestrel Packaging,124.86,card
+2026-05-21,packaging,BoxWorks Supply,333.42,transfer
+2026-05-21,shipping,North Star Freight,130.87,card
+2026-05-22,green coffee,Rio Verde Imports,1338.30,card
+2026-05-22,packaging,BoxWorks Supply,114.52,transfer
+2026-05-22,packaging ,BoxWorks Supply,83.27,card
+2026-05-22,packaging,BoxWorks Supply,408.67,transfer
+2026-05-25,shipping,QuickParcel,82.32,card
+2026-05-25,shipping,North Star Freight,99.86,card
+2026-05-25,marketing,PixelPress Print,393.58,transfer
+2026-05-26,shipping,North Star Freight,53.07,transfer
+2026-05-26,equipment,RoastTech Parts,274.62,card
+2026-05-27,marketing,PixelPress Print,229.98,card
+2026-05-28,green coffee,Highland Green Traders,1050.39,card
+2026-05-28,packaging,Kestrel Packaging,350.28,card
+2026-05-28,shipping,QuickParcel,104.71,transfer
+2026-05-28,marketing,Orchard Ads,150.29,card
+2026-05-29,green coffee,Rio Verde Imports,989.27,transfer
+2026-05-29,green coffee,Sunrise Bean Co,920.59,card
+2026-05-29,shipping,North Star Freight,40.16,transfer
+2026-05-29,shipping,QuickParcel,122.09,card
+2026-05-29,marketing,Orchard Ads,48.30,transfer
+2026-06-01,packaging,BoxWorks Supply,417.14,transfer
+2026-06-01,shipping,North Star Freight,167.93,card
+2026-06-01,equipment,RoastTech Parts,426.47,card
+2026-06-01,rent,Harbor Row Properties,3100.00,transfer
+2026-06-02,packaging,Kestrel Packaging,234.36,card
+2026-06-02,shipping,QuickParcel,96.70,card
+2026-06-02,shipping,North Star Freight,166.23,transfer
+2026-06-03,packaging,Kestrel Packaging,63.51,card
+2026-06-03,shipping,North Star Freight,88.41,transfer
+2026-06-03,marketing,Orchard Ads,291.69,transfer
+2026-06-04,shipping,QuickParcel,103.74,transfer
+2026-06-04,shipping,North Star Freight,65.92,card
+2026-06-04,shipping,QuickParcel,139.00,transfer
+2026-06-05,packaging,BoxWorks Supply,301.14,transfer
+2026-06-05,marketing,PixelPress Print,77.36,card
+2026-06-05,utilities,Fibrelink Internet,181.92,transfer
+2026-06-08,packaging,BoxWorks Supply,389.07,transfer
+2026-06-08,shipping,North Star Freight,151.95,transfer
+2026-06-08,marketing,Newsletter Co,122.74,card
+2026-06-08,marketing,PixelPress Print,344.34,transfer
+2026-06-10,green coffee,Sunrise Bean Co,1077.93,transfer
+2026-06-10,green coffee,Rio Verde Imports,1223.70,transfer
+2026-06-10,marketing,Orchard Ads,306.38,transfer
+2026-06-10,equipment,Cafe Gear Depot,42.10,transfer
+2026-06-11,green coffee,Rio Verde Imports,1893.36,card
+2026-06-11,packaging,Kestrel Packaging,193.76,transfer
+2026-06-12,shipping,QuickParcel,64.42,transfer
+2026-06-12,shipping,QuickParcel,85.78,card
+2026-06-12,utilities,Bay Power and Light,464.93,transfer
+2026-06-15,green coffee,Rio Verde Imports,1406.72,transfer
+2026-06-15,packaging,Kestrel Packaging,228.44,transfer
+2026-06-15,shipping,QuickParcel,134.38,card
+2026-06-15,shipping,QuickParcel,147.03,card
+2026-06-15,shipping,North Star Freight,117.24,card
+2026-06-15,marketing,PixelPress Print,252.66,transfer
+2026-06-16,green coffee,Sunrise Bean Co,617.20,transfer
+2026-06-17,packaging,BoxWorks Supply,280.10,card
+2026-06-17,shipping,North Star Freight,23.67,card
+2026-06-17,marketing,Orchard Ads,101.86,transfer
+2026-06-18,shipping,QuickParcel,145.29,card
+2026-06-18,shipping,North Star Freight,158.59,card
+2026-06-19,packaging,Kestrel Packaging,113.67,transfer
+2026-06-19,shipping,QuickParcel,149.16,card
+2026-06-19,shipping,North Star Freight,128.90,card
+2026-06-19,Shiping,North Star Freight,115.92,card
+2026-06-20,utilities,Fibrelink Internet,481.79,transfer
+2026-06-22,green coffee,Sunrise Bean Co,1940.75,transfer
+2026-06-22,green coffee,Rio Verde Imports,2039.10,transfer
+2026-06-22,packaging,BoxWorks Supply,222.38,transfer
+2026-06-23,green coffee,Rio Verde Imports,803.23,transfer
+2026-06-23,marketing,PixelPress Print,76.04,transfer
+2026-06-24,shipping,QuickParcel,101.97,card
+2026-06-25,shipping,North Star Freight,162.61,card
+2026-06-25,marketing,Newsletter Co,234.79,transfer
+2026-06-26,shipping,North Star Freight,52.56,card
+2026-06-26,shipping,North Star Freight,108.75,card
+2026-06-26,marketing,Orchard Ads,117.48,card
+2026-06-26,marketing,PixelPress Print,147.84,card
+2026-06-29,packaging,BoxWorks Supply,143.44,card
+2026-06-29,packaging,Kestrel Packaging,374.11,card
